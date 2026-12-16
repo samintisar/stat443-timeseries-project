@@ -34,7 +34,7 @@ knitr::opts_chunk$set(
 {\Large STAT 443 - Time Series \& Forecasting \par}
 \vspace{1.5cm}
 {\large
-Yolanda Wu\par
+Jensen Suhenda\par
 Samin Intisar\par
 Shannon Sulistio\par
 Yolanda Wu\par
